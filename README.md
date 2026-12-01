@@ -7,4 +7,4 @@ Experimental design for CD
 
 逐条记录配对t检验：Exp4CD/Design scheme/Paired_ttest_per_response.txt
 
-重复实验配对显著性检验：Exp4CD/Design scheme/Paired_ttest_repeated_experiment.txt
+重复实验配对t检验：Exp4CD/Design scheme/Paired_ttest_repeated_experiment.txt
