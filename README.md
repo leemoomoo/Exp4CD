@@ -1,7 +1,7 @@
 # Exp4CD
 Experimental design for CD
 
-## 需新增的客观评价指标：
+### 需新增的客观评价指标：
 
 [评价指标DOA](https://github.com/pycd-team/pycd-toolkit/blob/main/pycd/evaluate/metrics.py)
 
@@ -11,6 +11,6 @@ Experimental design for CD
 
 
 
-## 其它实验方案：
+### 其它实验方案：
 
 习题冷启动和长尾效应：Exp4CD/Design scheme/Exercise Cold-start & Long-tailed effect.docx
