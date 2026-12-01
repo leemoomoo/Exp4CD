@@ -1,5 +1,5 @@
 
-### 需新增的客观评价指标：
+### 需新增的指标和实验：
 
 [评价指标DOA](https://github.com/pycd-team/pycd-toolkit/blob/main/pycd/evaluate/metrics.py)
 
