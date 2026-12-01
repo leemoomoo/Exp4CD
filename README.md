@@ -1,5 +1,3 @@
-# Exp4CD
-Experimental design for CD
 
 ### 需新增的客观评价指标：
 
