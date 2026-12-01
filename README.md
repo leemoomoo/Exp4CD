@@ -5,6 +5,6 @@ Experimental design for CD
 
 习题冷启动和长尾效应：Exp4CD/Design scheme/Exercise Cold-start & Long-tailed effect.docx
 
-逐条记录配对t检验：Exp4CD/Design scheme/Paired_ttest_per_response.txt
+[逐条记录配对t检验](Design scheme/Paired_ttest_per_response.txt)
 
-重复实验配对t检验：Exp4CD/Design scheme/Paired_ttest_repeated_experiment.txt
+[重复实验配对t检验](Design scheme/Paired_ttest_repeated_experiment.txt)
