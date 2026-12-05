@@ -9,6 +9,8 @@
 
 [嵌入可视化实验](scheme/Embedding_stability_visualization.txt)（参考论文[KaNCD](https://github.com/leemoomoo/SSM/blob/main/paper/KaNCD.pdf)6.6节和图11~12）
 
+[学生/习题长尾性能实验](scheme/Long_tailed_effect.txt)
+
 ### 其它实验方案：
 
 [习题冷启动和习题频次群体错配](scheme/Exercise_cold_start_&_Frequency_group_mismatch.docx)
