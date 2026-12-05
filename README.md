@@ -11,4 +11,4 @@
 
 ### 其它实验方案：
 
-[习题冷启动和习题频次群体错配](scheme/Exercise Cold-start & Frequency-Group mismatch.docx)
+[习题冷启动和习题频次群体错配](scheme/Exercise cold-start & Frequency-group mismatch.docx)
