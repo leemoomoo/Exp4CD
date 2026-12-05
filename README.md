@@ -7,7 +7,7 @@
 
 [重复实验配对t检验](scheme/Paired_ttest_repeated_experiment.txt)
 
-[嵌入可视化实验](scheme/Embedding_stability_visualization.txt)（参考论文[KaNCD](https://github.com/leemoomoo/SSM/blob/main/paper/KaNCD.pdf)的第6.6节）
+[嵌入可视化实验](scheme/Embedding_stability_visualization.txt)（参考论文[KaNCD](https://github.com/leemoomoo/SSM/blob/main/paper/KaNCD.pdf)6.6节和图11~12）
 
 ### 其它实验方案：
 
