@@ -9,7 +9,7 @@
 
 [嵌入可视化实验](scheme/Embedding_stability_visualization.txt)（参考论文[KaNCD](https://github.com/leemoomoo/SSM/blob/main/paper/KaNCD.pdf)6.6节和图11~12）
 
-[学生/习题长尾性能实验](scheme/Long_tailed_effect.txt)
+[学生/习题长尾性能实验](scheme/Long_tailed_effect.txt)（注意：在习题冷启动数据集上，该实验仅进行学生侧长尾分析）
 
 ### 其它实验方案：
 
