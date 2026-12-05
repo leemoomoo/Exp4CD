@@ -1,5 +1,5 @@
 
-### 需新增的指标和实验：
+### 需新增的指标和实验（无需重新训练模型）：
 
 [评价指标DOA](https://github.com/pycd-team/pycd-toolkit/blob/main/pycd/evaluate/metrics.py)
 
